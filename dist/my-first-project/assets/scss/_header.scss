@@ -108,6 +108,17 @@
 		}
 	}
 
+	.logo {
+		a.navbar-brand {
+			display: inline-flex;
+			align-items: center;
+			cursor: pointer;
+			transition: opacity 0.2s ease;
+			&:hover {
+				opacity: 0.72;
+			}
+		}
+	}
 	.logo-dark {
 		display: none;
 		.fixed-header & {

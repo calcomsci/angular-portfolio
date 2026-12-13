@@ -1,2 +1,4 @@
 
 *.png
+!src/assets/img/*.png
+!dist/my-first-project/assets/img/*.png
